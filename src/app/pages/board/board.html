@@ -1,0 +1,81 @@
+<section class="hero panel" aria-labelledby="hero-name">
+  <h1 id="hero-name" class="hero__name">
+    <app-flap [text]="profile.name" variant="tile" />
+  </h1>
+
+  <div class="hero__info">
+    <p class="hero__title">{{ profile.title }}</p>
+    <p class="hero__city">{{ profile.city }}</p>
+    <p class="hero__status"><span class="lamp is-lit"></span>{{ profile.availability }}</p>
+  </div>
+
+  <p class="hero__summary">{{ profile.summary }}</p>
+</section>
+
+<div class="rail"></div>
+
+<section class="board panel" aria-labelledby="departures">
+  <h2 id="departures" class="board__title">Departures</h2>
+
+  <table class="board__table">
+    <thead>
+      <tr>
+        <th scope="col" class="board-label">Destination</th>
+        <th scope="col" class="board-label">Via</th>
+        <th scope="col" class="board-label">Type</th>
+        <th scope="col" class="board-label">Status</th>
+      </tr>
+    </thead>
+    @for (group of groups; track group.label) {
+      <tbody>
+        <tr class="group">
+          <th scope="rowgroup" colspan="4" class="board-label">{{ group.label }}</th>
+        </tr>
+        @for (row of group.rows; track row.href) {
+          <tr class="row" [class.row--departed]="row.status === 'departed'">
+            <td class="row__dest">
+              <div class="row__inner">
+              <span class="lamp" [class.is-lit]="row.status !== 'departed'"></span>
+              @if (row.external) {
+                <a class="row__link" [href]="row.href" target="_blank" rel="noopener" [attr.aria-label]="row.name + ' (opens in a new tab)'">
+                  <app-flap [text]="row.destination" [delay]="rowDelay.get(row) ?? 0" [animate]="cascade" />
+                </a>
+              } @else {
+                <a class="row__link" [routerLink]="row.href" [attr.aria-label]="row.name">
+                  <app-flap [text]="row.destination" [delay]="rowDelay.get(row) ?? 0" [animate]="cascade" />
+                </a>
+              }
+              <span class="row__sub" aria-hidden="true">{{ row.type }} · {{ row.via }}</span>
+              </div>
+            </td>
+            <td class="row__via">{{ row.via }}</td>
+            <td class="row__type">{{ row.type }}</td>
+            <td class="row__status" [attr.data-status]="row.status">
+              <div class="row__inner">
+                <app-flap [text]="statusLabel[row.status]" [delay]="(rowDelay.get(row) ?? 0) + 160" [animate]="cascade" />
+                <app-icon [name]="row.external ? 'external' : 'arrow-right'" />
+              </div>
+            </td>
+          </tr>
+        }
+      </tbody>
+    }
+  </table>
+</section>
+
+<div class="rail"></div>
+
+<section class="profile panel" aria-labelledby="profile-title">
+  <h2 id="profile-title" class="profile__title">Profile</h2>
+  <div class="profile__body">
+    <p class="profile__lede">{{ profile.ai }}</p>
+    <dl class="profile__list">
+      @for (s of skills; track s.label) {
+        <div>
+          <dt class="board-label">{{ s.label }}</dt>
+          <dd>{{ s.items }}</dd>
+        </div>
+      }
+    </dl>
+  </div>
+</section>

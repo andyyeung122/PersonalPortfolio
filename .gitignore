@@ -44,3 +44,9 @@ testem.log
 # System Files
 .DS_Store
 Thumbs.db
+
+# Angular cache
+/.angular/cache
+
+# Browser test artifacts
+/.playwright-mcp

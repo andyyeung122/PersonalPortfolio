@@ -1,5 +1,207 @@
-/* You can add global styles to this file, and also import other style files */
-@import '~@angular/material/prebuilt-themes/deeppurple-amber.css';
+// Split-flap concourse: matte flap panels in a brushed-steel frame.
 
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+:root {
+  --flap: #0b0b0d;
+  --cell-top: #1c1c20;
+  --cell-bottom: #151518;
+  --cell-split: #050506;
+  --bezel: #8e9398;
+  --bezel-light: #b4b8bc;
+  --steel-700: #2a2d31;
+  --steel-500: #5b5e63;
+  --steel-300: #a7aaaf;
+  --letter: #f2f2ee;
+  --prose: #dcddd8;
+  --dim: #8e9196;
+  --amber: #ffb000;
+  --amber-ink: #1a1200;
+
+  --font-board: 'Antonio Variable', 'Arial Narrow', sans-serif;
+  --font-read: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+
+  --gutter: clamp(16px, 3vw, 40px);
+  --frame: clamp(8px, 1.4vw, 20px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: dark;
+  scrollbar-color: var(--steel-500) var(--flap);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-read);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--letter);
+  // The steel bezel the black board is mounted in.
+  background-color: var(--bezel);
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--amber-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// ---- Shared board primitives -------------------------------------------
+
+.panel {
+  background: var(--flap);
+  border: 1px solid #000;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.05),
+    0 3px 10px rgb(0 0 0 / 0.45);
+}
+
+// Steel rail between board sections: a bar of the bezel, edged in black.
+.rail {
+  height: 12px;
+  border-block: 1px solid #000;
+  background: var(--bezel-light);
+}
+
+.board-label {
+  font-family: var(--font-board);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--steel-300);
+}
+
+.lamp {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--steel-700);
+  border: 1px solid #000;
+  transition: background-color 160ms var(--ease-out);
+
+  &.is-lit {
+    background: var(--amber);
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  min-height: 44px;
+  padding: 0.55em 1em;
+  font-family: var(--font-board);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--letter);
+  background: linear-gradient(180deg, var(--cell-top) 50%, var(--cell-bottom) 50%);
+  border: 1px solid var(--steel-500);
+  border-radius: 2px;
+  cursor: pointer;
+  transition:
+    border-color 160ms var(--ease-out),
+    color 160ms var(--ease-out),
+    background-color 160ms var(--ease-out);
+
+  &:hover {
+    border-color: var(--letter);
+  }
+
+  &--amber {
+    color: var(--amber);
+    border-color: var(--amber);
+
+    &:hover {
+      color: var(--amber-ink);
+      background: var(--amber);
+      border-color: var(--amber);
+    }
+  }
+
+  &--solid {
+    color: var(--amber-ink);
+    background: var(--amber);
+    border-color: var(--amber);
+
+    &:hover {
+      background: #ffc23d;
+      border-color: #ffc23d;
+    }
+  }
+
+  app-icon {
+    width: 1.05em;
+    height: 1.05em;
+  }
+}
+
+// ---- Route transitions ---------------------------------------------------
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 220ms;
+  animation-timing-function: var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

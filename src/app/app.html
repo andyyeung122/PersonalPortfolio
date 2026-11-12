@@ -1,0 +1,40 @@
+<a class="skip btn btn--solid" href="#main" (click)="skipToMain($event)">Skip to content</a>
+
+<div class="frame">
+  <header class="strip panel">
+    <a class="brand" routerLink="/" aria-label="Andy Yeung, home">
+      <span class="brand__tiles" aria-hidden="true"><span>A</span><span>Y</span></span>
+      <span class="brand__name">{{ profile.name }}</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li>
+          <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">Board</a>
+        </li>
+        <li>
+          <a routerLink="/resume" routerLinkActive="is-active" ariaCurrentWhenActive="page">Resume</a>
+        </li>
+        <li><a [routerLink]="[]" fragment="contact">Contact</a></li>
+      </ul>
+      <div class="nav__out">
+        <a class="btn btn--amber" [href]="profile.github" target="_blank" rel="noopener">
+          GitHub <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
+        </a>
+        <a class="btn btn--amber" [href]="profile.linkedin" target="_blank" rel="noopener">
+          LinkedIn <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="rail"></div>
+
+  <main id="main" #main tabindex="-1">
+    <router-outlet />
+  </main>
+
+  <div class="rail"></div>
+
+  <app-connections id="contact" />
+</div>

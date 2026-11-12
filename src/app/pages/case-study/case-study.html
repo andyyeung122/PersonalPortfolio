@@ -1,0 +1,69 @@
+@if (study(); as s) {
+  <article>
+    <header class="head panel">
+      <a class="back" routerLink="/"><app-icon name="arrow-left" /> Departures</a>
+
+      <h1 class="head__title">
+        <span class="sr-only">{{ s.title }}</span>
+        <app-flap [text]="s.flapTitle" variant="tile" aria-hidden="true" />
+      </h1>
+
+      <p class="head__summary">{{ s.summary }}</p>
+
+      <dl class="meta">
+        @for (m of s.meta; track m.label) {
+          <div class="meta__cell">
+            <dt class="board-label">{{ m.label }}</dt>
+            <dd>{{ m.value }}</dd>
+          </div>
+        }
+        <div class="meta__cell">
+          <dt class="board-label">Status</dt>
+          <dd class="meta__status"><span class="lamp is-lit"></span>Boarding</dd>
+        </div>
+      </dl>
+    </header>
+
+    <div class="rail"></div>
+
+    <div class="body panel">
+      <figure class="route">
+        <figcaption class="route__title">{{ s.diagram.caption }}</figcaption>
+        @for (line of s.diagram.lines; track line.name) {
+          <div class="route__line" [class.is-current]="line.current">
+            <p class="route__name">{{ line.name }}</p>
+            <ol class="route__stops">
+              @for (stop of line.stops; track stop) {
+                <li>{{ stop }}</li>
+              }
+            </ol>
+          </div>
+        }
+      </figure>
+
+      <div class="prose">
+        @for (section of s.sections; track section.heading) {
+          <section>
+            <h2>{{ section.heading }}</h2>
+            @for (p of section.paragraphs; track $index) {
+              <p>{{ p }}</p>
+            }
+          </section>
+        }
+      </div>
+    </div>
+
+    @if (next(); as n) {
+      <div class="rail"></div>
+      <nav class="next panel" aria-label="Next case study">
+        <a class="next__link" [routerLink]="['/work', n.slug]">
+          <span class="board-label">Next departure</span>
+          <span class="next__title">{{ n.title }}</span>
+          <app-icon name="arrow-right" />
+        </a>
+      </nav>
+    }
+  </article>
+} @else {
+  <app-not-found-page />
+}

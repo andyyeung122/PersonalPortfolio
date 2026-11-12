@@ -1,0 +1,270 @@
+:host {
+  display: block;
+}
+
+// ---- Head: the route card ------------------------------------------------
+
+.head {
+  display: grid;
+  gap: 24px;
+  padding: clamp(20px, 3vw, 36px) var(--gutter) clamp(24px, 3vw, 40px);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  width: fit-content;
+  min-height: 44px;
+  font-family: var(--font-board);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--steel-300);
+
+  &:hover {
+    color: var(--amber);
+  }
+}
+
+.head__title {
+  font-size: clamp(2.25rem, 6.4vw, 5.25rem);
+  font-weight: inherit;
+  line-height: 1;
+}
+
+.head__summary {
+  max-width: 62ch;
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  line-height: 1.55;
+  color: var(--prose);
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 2px;
+  margin-top: 8px;
+  background: var(--steel-700);
+  border: 2px solid var(--steel-700);
+}
+
+.meta__cell {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 14px 16px 16px;
+  background: var(--flap);
+
+  dd {
+    font-family: var(--font-board);
+    font-size: 1.25rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.25;
+  }
+}
+
+.meta__status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--amber);
+}
+
+// ---- Body: diagram then prose ---------------------------------------------
+
+.body {
+  padding: clamp(24px, 4vw, 56px) var(--gutter);
+}
+
+.route {
+  display: grid;
+  gap: 22px;
+  max-width: 1100px;
+  padding-bottom: clamp(28px, 4vw, 48px);
+  margin-bottom: clamp(28px, 4vw, 48px);
+  border-bottom: 2px solid var(--steel-700);
+}
+
+.route__title {
+  font-family: var(--font-board);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.route__line {
+  display: grid;
+  gap: 14px;
+}
+
+.route__name {
+  font-family: var(--font-board);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.route__stops {
+  --line: var(--steel-500);
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  // The track the stops sit on.
+  &::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    right: 0;
+    top: 7px;
+    height: 2px;
+    background: var(--line);
+  }
+
+  li {
+    position: relative;
+    padding-top: 30px;
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    color: var(--dim);
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--flap);
+      border: 2px solid var(--line);
+    }
+  }
+}
+
+.route__line.is-current {
+  .route__name {
+    color: var(--amber);
+  }
+
+  .route__stops {
+    --line: var(--amber);
+
+    li {
+      color: var(--letter);
+    }
+
+    li::before {
+      background: var(--amber);
+    }
+  }
+}
+
+.prose {
+  max-width: 68ch;
+
+  section + section {
+    margin-top: clamp(36px, 4vw, 52px);
+  }
+
+  h2 {
+    font-family: var(--font-board);
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+
+  p {
+    font-size: 1.1875rem;
+    line-height: 1.7;
+    color: var(--prose);
+    text-wrap: pretty;
+  }
+
+  p + p {
+    margin-top: 1em;
+  }
+}
+
+// ---- Next departure --------------------------------------------------------
+
+.next__link {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px 28px;
+  padding: 24px var(--gutter);
+  text-decoration: none;
+  transition: background-color 160ms var(--ease-out);
+
+  &:hover {
+    background: #131316;
+  }
+
+  &:hover .next__title {
+    color: var(--amber);
+  }
+
+  app-icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    color: var(--amber);
+  }
+}
+
+.next__title {
+  font-family: var(--font-board);
+  font-size: clamp(1.375rem, 2.6vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+@media (max-width: 720px) {
+  .route__stops {
+    grid-template-columns: 1fr;
+    gap: 18px;
+
+    &::before {
+      left: 7px;
+      right: auto;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      height: auto;
+    }
+
+    li {
+      padding-top: 0;
+      padding-left: 32px;
+    }
+  }
+
+  // The nav's accessible name already says "Next case study"; the visible
+  // label would stack above the title as a kicker on narrow screens.
+  .next__link {
+    grid-template-columns: 1fr auto;
+
+    .board-label {
+      display: none;
+    }
+  }
+}

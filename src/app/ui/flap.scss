@@ -1,0 +1,72 @@
+:host {
+  display: inline-block;
+  font-family: var(--font-board);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.flap__cells {
+  display: inline-flex;
+  flex-wrap: wrap;
+  column-gap: var(--word-gap, 0.32em);
+  row-gap: var(--line-gap, 0.08em);
+}
+
+.flap__word {
+  display: inline-flex;
+  gap: var(--cell-gap, 0.05em);
+  white-space: nowrap;
+}
+
+.flap__cell {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: var(--cell-w, 0.62em);
+  height: var(--cell-h, 1.24em);
+  border-radius: var(--cell-r, 2px);
+  background: linear-gradient(180deg, var(--cell-top) 50%, var(--cell-bottom) 50%);
+
+  // The hinge: a hairline split across every flap.
+  &::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    top: calc(50% - 0.5px);
+    height: 1px;
+    background: var(--cell-split);
+  }
+}
+
+// Large header tiles: heavier flaps with a visible hinge pin on each side.
+:host(.flap--tile) {
+  --cell-w: 0.66em;
+  --cell-h: 1.22em;
+  --cell-gap: 0.06em;
+  --cell-r: 3px;
+  font-weight: 600;
+
+  .flap__cell {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.06),
+      0 2px 3px rgb(0 0 0 / 0.6);
+
+    &::after {
+      height: 2px;
+      top: calc(50% - 1px);
+    }
+  }
+}
+
+// Row text: quieter cells, the board's ruled grid rather than tiles.
+:host(.flap--row) {
+  --cell-w: 0.6em;
+  --cell-h: 1.36em;
+  --cell-gap: 0.04em;
+  --word-gap: 0.3em;
+  letter-spacing: 0;
+
+  .flap__cell::after {
+    opacity: 0.7;
+  }
+}
