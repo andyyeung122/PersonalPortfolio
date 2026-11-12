@@ -1,0 +1,148 @@
+:host {
+  display: block;
+}
+
+.frame {
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: var(--frame);
+}
+
+main {
+  display: block;
+  outline: none;
+}
+
+.skip {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  z-index: 10;
+  transform: translateY(-200%);
+
+  &:focus-visible {
+    transform: none;
+  }
+}
+
+// ---- Top strip -----------------------------------------------------------
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 12px var(--gutter);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+
+.brand__tiles {
+  display: inline-flex;
+  gap: 3px;
+  font-family: var(--font-board);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1;
+
+  span {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 1.15em;
+    height: 1.5em;
+    border-radius: 2px;
+    background: linear-gradient(180deg, var(--cell-top) 50%, var(--cell-bottom) 50%);
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      top: calc(50% - 1px);
+      height: 2px;
+      background: var(--cell-split);
+    }
+  }
+}
+
+.brand__name {
+  font-family: var(--font-board);
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 28px;
+
+  ul {
+    display: flex;
+    gap: 4px 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  ul a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: var(--font-board);
+    font-size: 1.0625rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--steel-300);
+    border-bottom: 2px solid transparent;
+    transition: color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+
+    &:hover {
+      color: var(--letter);
+    }
+
+    &.is-active {
+      color: var(--letter);
+      border-bottom-color: var(--amber);
+    }
+  }
+}
+
+.nav__out {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 720px) {
+  .brand__name {
+    display: none;
+  }
+
+  .strip {
+    padding-block: 10px;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav ul {
+    gap: 4px 18px;
+  }
+
+  .nav__out .btn {
+    padding-inline: 0.75em;
+    letter-spacing: 0.12em;
+  }
+}

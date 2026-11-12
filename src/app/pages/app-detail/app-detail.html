@@ -1,0 +1,71 @@
+@if (app(); as a) {
+  <article>
+    <header class="head panel">
+      <a class="back" routerLink="/"><app-icon name="arrow-left" /> Departures</a>
+
+      <h1 class="head__title">
+        <span class="sr-only">{{ a.name }}</span>
+        <app-flap [text]="a.flapTitle" variant="tile" aria-hidden="true" />
+      </h1>
+
+      <p class="head__summary">{{ a.summary }}</p>
+
+      <div class="actions">
+        <a class="btn btn--solid" [href]="a.liveUrl" target="_blank" rel="noopener">
+          Open the app <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
+        </a>
+        <a class="btn" [href]="a.repoUrl" target="_blank" rel="noopener">
+          View the code <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </div>
+
+      @if (a.notice) {
+        <p class="notice"><span class="lamp is-lit"></span><span>{{ a.notice }}</span></p>
+      }
+
+      <dl class="meta">
+        @for (m of a.meta; track m.label) {
+          <div class="meta__cell">
+            <dt class="board-label">{{ m.label }}</dt>
+            <dd>{{ m.value }}</dd>
+          </div>
+        }
+        <div class="meta__cell">
+          <dt class="board-label">Status</dt>
+          <dd class="meta__status"><span class="lamp is-lit"></span>On time</dd>
+        </div>
+      </dl>
+    </header>
+
+    <div class="rail"></div>
+
+    <div class="body panel">
+      <figure class="display">
+        <div class="display__screen">
+          <img
+            [src]="a.screenshot.src"
+            [width]="a.screenshot.width"
+            [height]="a.screenshot.height"
+            [alt]="a.screenshot.alt"
+          />
+        </div>
+        <figcaption>{{ a.screenshot.caption }}</figcaption>
+      </figure>
+
+      <div class="highlights">
+        @for (h of a.highlights; track h.heading) {
+          <section>
+            <h2>{{ h.heading }}</h2>
+            <ul>
+              @for (p of h.points; track $index) {
+                <li>{{ p }}</li>
+              }
+            </ul>
+          </section>
+        }
+      </div>
+    </div>
+  </article>
+} @else {
+  <app-not-found-page />
+}
