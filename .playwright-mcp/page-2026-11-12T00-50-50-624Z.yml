@@ -1,0 +1,350 @@
+- generic [ref=f36e2]:
+  - link "Skip to content" [ref=f36e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f36e4]:
+    - banner [ref=f36e5]:
+      - link "Andy Yeung, home" [ref=f36e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f36e7]:
+          - generic [ref=f36e8]: A
+          - generic [ref=f36e9]: "Y"
+      - navigation "Primary" [ref=f36e10]:
+        - list [ref=f36e11]:
+          - listitem [ref=f36e12]:
+            - link "Board" [ref=f36e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f36e14]:
+            - link "Resume" [ref=f36e15] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f36e16]:
+            - link "Contact" [ref=f36e17] [cursor=pointer]:
+              - /url: /#contact
+        - generic [ref=f36e18]:
+          - link "GitHub (opens in a new tab)" [ref=f36e19] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f36e24]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f36e25] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f36e30]: (opens in a new tab)
+    - main [ref=f36e32]:
+      - generic [ref=f36e33]:
+        - region "Andy Yeung" [ref=f36e34]:
+          - heading "Andy Yeung" [level=1] [ref=f36e35]:
+            - generic [ref=f36e36]:
+              - generic [ref=f36e37]: Andy Yeung
+              - generic [aria-hidden] [ref=f36e38]:
+                - generic [ref=f36e39]:
+                  - generic [ref=f36e40]: A
+                  - generic [ref=f36e41]: "N"
+                  - generic [ref=f36e42]: D
+                  - generic [ref=f36e43]: "Y"
+                - generic [ref=f36e44]:
+                  - generic [ref=f36e45]: "Y"
+                  - generic [ref=f36e46]: E
+                  - generic [ref=f36e47]: U
+                  - generic [ref=f36e48]: "N"
+                  - generic [ref=f36e49]: G
+          - generic [ref=f36e50]:
+            - paragraph [ref=f36e51]: Full Stack Software Engineer
+            - paragraph [ref=f36e52]: New York, NY
+            - paragraph [ref=f36e53]: Open to full-time roles
+          - paragraph [ref=f36e55]: I build enterprise financial-services web applications, from accessible TypeScript front ends to RESTful C#/.NET backends on SQL Server. At SS&C I led our move from server-side rendering to a single-page app and re-architected an Angular design system into a framework-agnostic component library teams across the org adopted.
+        - region "Departures" [ref=f36e57]:
+          - heading "Departures" [level=2] [ref=f36e58]
+          - table [ref=f36e59]:
+            - rowgroup [ref=f36e60]:
+              - row [ref=f36e61]:
+                - columnheader "Destination" [ref=f36e62]
+                - columnheader "Via" [ref=f36e63]
+                - columnheader "Status" [ref=f36e64]
+            - rowgroup [ref=f36e65]:
+              - row [ref=f36e66]:
+                - rowheader "Case studies" [ref=f36e67]
+              - row [ref=f36e68]:
+                - cell [ref=f36e69]:
+                  - generic [ref=f36e70]:
+                    - link "SSR to SPA migration case study" [ref=f36e72] [cursor=pointer]:
+                      - /url: /work/ssr-to-spa
+                      - generic [ref=f36e73]:
+                        - generic [ref=f36e74]: SSR to SPA migration
+                        - generic [aria-hidden] [ref=f36e75]:
+                          - generic [ref=f36e76]:
+                            - generic [ref=f36e77]: S
+                            - generic [ref=f36e78]: S
+                            - generic [ref=f36e79]: R
+                          - generic [ref=f36e80]:
+                            - generic [ref=f36e81]: T
+                            - generic [ref=f36e82]: O
+                          - generic [ref=f36e83]:
+                            - generic [ref=f36e84]: S
+                            - generic [ref=f36e85]: P
+                            - generic [ref=f36e86]: A
+                          - generic [ref=f36e87]:
+                            - generic [ref=f36e88]: M
+                            - generic [ref=f36e89]: I
+                            - generic [ref=f36e90]: G
+                            - generic [ref=f36e91]: R
+                            - generic [ref=f36e92]: A
+                            - generic [ref=f36e93]: T
+                            - generic [ref=f36e94]: I
+                            - generic [ref=f36e95]: O
+                            - generic [ref=f36e96]: "N"
+                    - generic [aria-hidden] [ref=f36e97]: Case study · SS&C · 2024–26
+                - cell "Boarding" [ref=f36e98]:
+                  - generic [ref=f36e100]:
+                    - generic [ref=f36e101]: Boarding
+                    - generic [ref=f36e103]:
+                      - generic [ref=f36e104]: B
+                      - generic [ref=f36e105]: O
+                      - generic [ref=f36e106]: A
+                      - generic [ref=f36e107]: R
+                      - generic [ref=f36e108]: D
+                      - generic [ref=f36e109]: I
+                      - generic [ref=f36e110]: "N"
+                      - generic [ref=f36e111]: G
+              - row [ref=f36e115]:
+                - cell [ref=f36e116]:
+                  - generic [ref=f36e117]:
+                    - link "Framework-agnostic component library case study" [ref=f36e119] [cursor=pointer]:
+                      - /url: /work/component-library
+                      - generic [ref=f36e120]:
+                        - generic [ref=f36e121]: Component library
+                        - generic [aria-hidden] [ref=f36e122]:
+                          - generic [ref=f36e123]:
+                            - generic [ref=f36e124]: C
+                            - generic [ref=f36e125]: O
+                            - generic [ref=f36e126]: M
+                            - generic [ref=f36e127]: P
+                            - generic [ref=f36e128]: O
+                            - generic [ref=f36e129]: "N"
+                            - generic [ref=f36e130]: E
+                            - generic [ref=f36e131]: "N"
+                            - generic [ref=f36e132]: T
+                          - generic [ref=f36e133]:
+                            - generic [ref=f36e134]: L
+                            - generic [ref=f36e135]: I
+                            - generic [ref=f36e136]: B
+                            - generic [ref=f36e137]: R
+                            - generic [ref=f36e138]: A
+                            - generic [ref=f36e139]: R
+                            - generic [ref=f36e140]: "Y"
+                    - generic [aria-hidden] [ref=f36e141]: Case study · SS&C · 2022–26
+                - cell "Boarding" [ref=f36e142]:
+                  - generic [ref=f36e144]:
+                    - generic [ref=f36e145]: Boarding
+                    - generic [ref=f36e147]:
+                      - generic [ref=f36e148]: B
+                      - generic [ref=f36e149]: O
+                      - generic [ref=f36e150]: A
+                      - generic [ref=f36e151]: R
+                      - generic [ref=f36e152]: D
+                      - generic [ref=f36e153]: I
+                      - generic [ref=f36e154]: "N"
+                      - generic [ref=f36e155]: G
+            - rowgroup [ref=f36e159]:
+              - row [ref=f36e160]:
+                - rowheader "Live apps" [ref=f36e161]
+              - row [ref=f36e162]:
+                - cell [ref=f36e163]:
+                  - generic [ref=f36e164]:
+                    - link "Spotter, live app (opens in a new tab)" [ref=f36e166] [cursor=pointer]:
+                      - /url: https://spotter-2db82.web.app
+                      - generic [ref=f36e167]:
+                        - generic [ref=f36e168]: Spotter
+                        - generic [ref=f36e170]:
+                          - generic [ref=f36e171]: S
+                          - generic [ref=f36e172]: P
+                          - generic [ref=f36e173]: O
+                          - generic [ref=f36e174]: T
+                          - generic [ref=f36e175]: T
+                          - generic [ref=f36e176]: E
+                          - generic [ref=f36e177]: R
+                    - generic [aria-hidden] [ref=f36e178]: Live app · Angular · Firebase
+                - cell "On time" [ref=f36e179]:
+                  - generic [ref=f36e181]:
+                    - generic [ref=f36e182]: On time
+                    - generic [aria-hidden] [ref=f36e183]:
+                      - generic [ref=f36e184]:
+                        - generic [ref=f36e185]: O
+                        - generic [ref=f36e186]: "N"
+                      - generic [ref=f36e187]:
+                        - generic [ref=f36e188]: T
+                        - generic [ref=f36e189]: I
+                        - generic [ref=f36e190]: M
+                        - generic [ref=f36e191]: E
+            - rowgroup [ref=f36e196]:
+              - row [ref=f36e197]:
+                - rowheader "Archive" [ref=f36e198]
+              - row [ref=f36e199]:
+                - cell [ref=f36e200]:
+                  - generic [ref=f36e201]:
+                    - link "Snikie on GitHub (opens in a new tab)" [ref=f36e203] [cursor=pointer]:
+                      - /url: https://github.com/snikie/Snikie
+                      - generic [ref=f36e204]:
+                        - generic [ref=f36e205]: Snikie
+                        - generic [ref=f36e207]:
+                          - generic [ref=f36e208]: S
+                          - generic [ref=f36e209]: "N"
+                          - generic [ref=f36e210]: I
+                          - generic [ref=f36e211]: K
+                          - generic [ref=f36e212]: I
+                          - generic [ref=f36e213]: E
+                    - generic [aria-hidden] [ref=f36e214]: Archive · Angular · Firebase
+                - cell "Departed" [ref=f36e215]:
+                  - generic [ref=f36e217]:
+                    - generic [ref=f36e218]: Departed
+                    - generic [ref=f36e220]:
+                      - generic [ref=f36e221]: D
+                      - generic [ref=f36e222]: E
+                      - generic [ref=f36e223]: P
+                      - generic [ref=f36e224]: A
+                      - generic [ref=f36e225]: R
+                      - generic [ref=f36e226]: T
+                      - generic [ref=f36e227]: E
+                      - generic [ref=f36e228]: D
+              - row [ref=f36e233]:
+                - cell [ref=f36e234]:
+                  - generic [ref=f36e235]:
+                    - link "Fitness Calendar on GitHub (opens in a new tab)" [ref=f36e237] [cursor=pointer]:
+                      - /url: https://github.com/varunchennamadhava/FitnessCalander
+                      - generic [ref=f36e238]:
+                        - generic [ref=f36e239]: Fitness Calendar
+                        - generic [aria-hidden] [ref=f36e240]:
+                          - generic [ref=f36e241]:
+                            - generic [ref=f36e242]: F
+                            - generic [ref=f36e243]: I
+                            - generic [ref=f36e244]: T
+                            - generic [ref=f36e245]: "N"
+                            - generic [ref=f36e246]: E
+                            - generic [ref=f36e247]: S
+                            - generic [ref=f36e248]: S
+                          - generic [ref=f36e249]:
+                            - generic [ref=f36e250]: C
+                            - generic [ref=f36e251]: A
+                            - generic [ref=f36e252]: L
+                            - generic [ref=f36e253]: E
+                            - generic [ref=f36e254]: "N"
+                            - generic [ref=f36e255]: D
+                            - generic [ref=f36e256]: A
+                            - generic [ref=f36e257]: R
+                    - generic [aria-hidden] [ref=f36e258]: Archive · Angular · MySQL
+                - cell "Departed" [ref=f36e259]:
+                  - generic [ref=f36e261]:
+                    - generic [ref=f36e262]: Departed
+                    - generic [ref=f36e264]:
+                      - generic [ref=f36e265]: D
+                      - generic [ref=f36e266]: E
+                      - generic [ref=f36e267]: P
+                      - generic [ref=f36e268]: A
+                      - generic [ref=f36e269]: R
+                      - generic [ref=f36e270]: T
+                      - generic [ref=f36e271]: E
+                      - generic [ref=f36e272]: D
+              - row [ref=f36e277]:
+                - cell [ref=f36e278]:
+                  - generic [ref=f36e279]:
+                    - link "EbayAmazon on GitHub (opens in a new tab)" [ref=f36e281] [cursor=pointer]:
+                      - /url: https://github.com/andyyeung122/EbayAmazon
+                      - generic [ref=f36e282]:
+                        - generic [ref=f36e283]: EbayAmazon
+                        - generic [ref=f36e285]:
+                          - generic [ref=f36e286]: E
+                          - generic [ref=f36e287]: B
+                          - generic [ref=f36e288]: A
+                          - generic [ref=f36e289]: "Y"
+                          - generic [ref=f36e290]: A
+                          - generic [ref=f36e291]: M
+                          - generic [ref=f36e292]: A
+                          - generic [ref=f36e293]: Z
+                          - generic [ref=f36e294]: O
+                          - generic [ref=f36e295]: "N"
+                    - generic [aria-hidden] [ref=f36e296]: Archive · Java
+                - cell "Departed" [ref=f36e297]:
+                  - generic [ref=f36e299]:
+                    - generic [ref=f36e300]: Departed
+                    - generic [ref=f36e302]:
+                      - generic [ref=f36e303]: D
+                      - generic [ref=f36e304]: E
+                      - generic [ref=f36e305]: P
+                      - generic [ref=f36e306]: A
+                      - generic [ref=f36e307]: R
+                      - generic [ref=f36e308]: T
+                      - generic [ref=f36e309]: E
+                      - generic [ref=f36e310]: D
+              - row [ref=f36e315]:
+                - cell [ref=f36e316]:
+                  - generic [ref=f36e317]:
+                    - link "Mini-Game on GitHub (opens in a new tab)" [ref=f36e319] [cursor=pointer]:
+                      - /url: https://github.com/SheinH/Survival-Game
+                      - generic [ref=f36e320]:
+                        - generic [ref=f36e321]: Mini-Game
+                        - generic [ref=f36e323]:
+                          - generic [ref=f36e324]: M
+                          - generic [ref=f36e325]: I
+                          - generic [ref=f36e326]: "N"
+                          - generic [ref=f36e327]: I
+                          - generic [ref=f36e328]: "-"
+                          - generic [ref=f36e329]: G
+                          - generic [ref=f36e330]: A
+                          - generic [ref=f36e331]: M
+                          - generic [ref=f36e332]: E
+                    - generic [aria-hidden] [ref=f36e333]: Archive · Java
+                - cell "Departed" [ref=f36e334]:
+                  - generic [ref=f36e336]:
+                    - generic [ref=f36e337]: Departed
+                    - generic [ref=f36e339]:
+                      - generic [ref=f36e340]: D
+                      - generic [ref=f36e341]: E
+                      - generic [ref=f36e342]: P
+                      - generic [ref=f36e343]: A
+                      - generic [ref=f36e344]: R
+                      - generic [ref=f36e345]: T
+                      - generic [ref=f36e346]: E
+                      - generic [ref=f36e347]: D
+        - region "Profile" [ref=f36e353]:
+          - heading "Profile" [level=2] [ref=f36e354]
+          - generic [ref=f36e355]:
+            - paragraph [ref=f36e356]: I use Claude Code daily to move faster, and I review everything it writes before it ships.
+            - generic [ref=f36e357]:
+              - generic [ref=f36e358]:
+                - term [ref=f36e359]: Languages
+                - definition [ref=f36e360]: TypeScript, JavaScript, C#, Python, SQL (MySQL, T-SQL), HTML, CSS/SCSS
+              - generic [ref=f36e361]:
+                - term [ref=f36e362]: Frameworks & tools
+                - definition [ref=f36e363]: Angular, Vue, React, RxJS, .NET, Postman, Git, Jira, Swagger, Storybook, AG Grid
+              - generic [ref=f36e364]:
+                - term [ref=f36e365]: AI & agentic tools
+                - definition [ref=f36e366]: Claude Code
+              - generic [ref=f36e367]:
+                - term [ref=f36e368]: Education
+                - definition [ref=f36e369]: B.S. Computer Science, The City College of New York, December 2020
+    - contentinfo "Connections" [ref=f36e372]:
+      - heading "Connections" [level=2] [ref=f36e373]
+      - list [ref=f36e374]:
+        - listitem [ref=f36e375]:
+          - generic [ref=f36e376]: Email
+          - link "andyyeung122@gmail.com" [ref=f36e377] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f36e378]:
+          - generic [ref=f36e379]: Phone
+          - link "646-387-0136" [ref=f36e380] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f36e381]:
+          - generic [ref=f36e382]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f36e383] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f36e388]: (opens in a new tab)
+        - listitem [ref=f36e389]:
+          - generic [ref=f36e390]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f36e391] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f36e396]: (opens in a new tab)
+        - listitem [ref=f36e397]:
+          - generic [ref=f36e398]: Resume
+          - link "View or download the PDF" [ref=f36e399] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f36e403]: Andy Yeung · New York, NY

@@ -1,0 +1,137 @@
+- generic [ref=f55e2]:
+  - link "Skip to content" [ref=f55e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f55e4]:
+    - banner [ref=f55e5]:
+      - link "Andy Yeung, home" [ref=f55e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f55e7]:
+          - generic [ref=f55e8]: A
+          - generic [ref=f55e9]: "Y"
+      - navigation "Primary" [ref=f55e10]:
+        - list [ref=f55e11]:
+          - listitem [ref=f55e12]:
+            - link "Board" [ref=f55e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f55e14]:
+            - link "Resume" [ref=f55e15] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f55e16]:
+            - link "Contact" [ref=f55e17] [cursor=pointer]:
+              - /url: /apps/mini-tallyiq#contact
+        - generic [ref=f55e18]:
+          - link "GitHub (opens in a new tab)" [ref=f55e19] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f55e24]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f55e25] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f55e30]: (opens in a new tab)
+    - main [ref=f55e32]:
+      - article [ref=f55e34]:
+        - generic [ref=f55e35]:
+          - link "Departures" [ref=f55e36] [cursor=pointer]:
+            - /url: /
+          - heading "Mini TallyIQ" [level=1] [ref=f55e40]:
+            - generic [aria-hidden] [ref=f55e42]:
+              - generic [ref=f55e43]: Mini TallyIQ
+              - generic [aria-hidden] [ref=f55e44]:
+                - generic [ref=f55e45]:
+                  - generic [ref=f55e46]: M
+                  - generic [ref=f55e47]: I
+                  - generic [ref=f55e48]: "N"
+                  - generic [ref=f55e49]: I
+                - generic [ref=f55e50]:
+                  - generic [ref=f55e51]: T
+                  - generic [ref=f55e52]: A
+                  - generic [ref=f55e53]: L
+                  - generic [ref=f55e54]: L
+                  - generic [ref=f55e55]: "Y"
+                  - generic [ref=f55e56]: I
+                  - generic [ref=f55e57]: Q
+          - paragraph [ref=f55e58]: "A practice internal finance app: customers, campaigns, invoices with an approval workflow, credit memos, an append-only audit trail, delivery reconciliation, a NetSuite sync with retries, payments, AR aging, a dashboard, anomaly flags and invoice PDFs."
+          - generic [ref=f55e59]:
+            - link "Open the app (opens in a new tab)" [ref=f55e60] [cursor=pointer]:
+              - /url: https://mini-tallyiq.onrender.com
+              - text: Open the app
+              - generic [ref=f55e65]: (opens in a new tab)
+            - link "View the code (opens in a new tab)" [ref=f55e66] [cursor=pointer]:
+              - /url: https://github.com/andyyeung122/mini-TallyIQ
+              - text: View the code
+              - generic [ref=f55e71]: (opens in a new tab)
+          - paragraph [ref=f55e72]:
+            - generic [ref=f55e74]: Runs on Render’s free plan, so it sleeps when idle and the first visit can take about a minute to wake. Demo data is fictional and resets on restart. Pick who you’re acting as (Priya, Marcus or Dana) in the top right to try the approval workflow.
+          - generic [ref=f55e75]:
+            - generic [ref=f55e76]:
+              - term [ref=f55e77]: Front end
+              - definition [ref=f55e78]: React · TypeScript · Recharts
+            - generic [ref=f55e79]:
+              - term [ref=f55e80]: Back end
+              - definition [ref=f55e81]: FastAPI · SQLAlchemy · SQLite
+            - generic [ref=f55e82]:
+              - term [ref=f55e83]: Hosting
+              - definition [ref=f55e84]: Docker on Render
+            - generic [ref=f55e85]:
+              - term [ref=f55e86]: Tests
+              - definition [ref=f55e87]: pytest
+            - generic [ref=f55e88]:
+              - term [ref=f55e89]: Status
+              - definition [ref=f55e90]: On time
+        - generic [ref=f55e93]:
+          - figure "The dashboard, acting as Priya (AR specialist), with six months of demo data." [ref=f55e94]:
+            - 'img "Mini TallyIQ dashboard: open receivables, past due, days sales outstanding and 30-day collections, a needs-attention notice, a billed versus collected chart by month, and open receivables by age." [ref=f55e96]'
+          - generic [ref=f55e98]:
+            - generic [ref=f55e99]:
+              - heading "Approvals with segregation of duties" [level=2] [ref=f55e100]
+              - list [ref=f55e101]:
+                - listitem [ref=f55e102]: Invoices move draft → pending approval → approved → posted. Skipping a step is rejected, and sending one back requires a reason.
+                - listitem [ref=f55e103]: Nobody approves an invoice they prepared or submitted, or a credit memo they created, even with both roles.
+                - listitem [ref=f55e104]: The server sends each invoice’s allowed actions for the current user, the UI renders only those buttons, and the API re-checks every request.
+                - listitem [ref=f55e105]: Transitions are conditional updates, so if two approvers click at once, one wins and the other gets a 409.
+            - generic [ref=f55e106]:
+              - heading "Posted means immutable" [level=2] [ref=f55e107]
+              - list [ref=f55e108]:
+                - listitem [ref=f55e109]: Corrections go through credit memos, which can’t exceed what’s left on the invoice.
+                - listitem [ref=f55e110]: Every change writes before and after snapshots, actor and reason to an append-only audit log, in the same transaction as the change.
+                - listitem [ref=f55e111]: A SQLAlchemy before_flush hook refuses to edit audit events or posted invoices, or delete financial records, even from code that bypasses the API.
+            - generic [ref=f55e112]:
+              - heading "Reconciliation and NetSuite sync" [level=2] [ref=f55e113]
+              - list [ref=f55e114]:
+                - listitem [ref=f55e115]: Delivery CSV imports are all-or-nothing with line-numbered errors, refuse duplicate files by checksum, and handle restated days.
+                - listitem [ref=f55e116]: Variances over a threshold are flagged and valued in dollars, and new data reopens a resolved flag.
+                - listitem [ref=f55e117]: Posting and queueing the sync share one transaction (a transactional outbox). Idempotency keys, backoff retries and worker leases keep the mock NetSuite from ever getting a duplicate.
+            - generic [ref=f55e118]:
+              - heading "Dashboard, aging and anomaly flags" [level=2] [ref=f55e119]
+              - list [ref=f55e120]:
+                - listitem [ref=f55e121]: "Point-in-time AR aging and DSO: move the as-of date and everything recomputes as it stood that day."
+                - listitem [ref=f55e122]: Anomaly flags use a median-based modified z-score so one huge past invoice can’t skew them. Approving a flagged invoice requires a note.
+                - listitem [ref=f55e123]: Invoice PDFs render on the server, with a DRAFT watermark on anything not posted. Charts use a color-blind-checked palette and offer table views.
+    - contentinfo "Connections" [ref=f55e126]:
+      - heading "Connections" [level=2] [ref=f55e127]
+      - list [ref=f55e128]:
+        - listitem [ref=f55e129]:
+          - generic [ref=f55e130]: Email
+          - link "andyyeung122@gmail.com" [ref=f55e131] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f55e132]:
+          - generic [ref=f55e133]: Phone
+          - link "646-387-0136" [ref=f55e134] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f55e135]:
+          - generic [ref=f55e136]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f55e137] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f55e142]: (opens in a new tab)
+        - listitem [ref=f55e143]:
+          - generic [ref=f55e144]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f55e145] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f55e150]: (opens in a new tab)
+        - listitem [ref=f55e151]:
+          - generic [ref=f55e152]: Resume
+          - link "View or download the PDF" [ref=f55e153] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f55e157]: Andy Yeung · New York, NY

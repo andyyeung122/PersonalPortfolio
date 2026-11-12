@@ -1,0 +1,78 @@
+- generic [ref=f51e2]:
+  - link "Skip to content" [ref=f51e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f51e4]:
+    - banner [ref=f51e5]:
+      - link "Andy Yeung, home" [ref=f51e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f51e7]:
+          - generic [ref=f51e8]: A
+          - generic [ref=f51e9]: "Y"
+        - generic [ref=f51e10]: Andy Yeung
+      - navigation "Primary" [ref=f51e11]:
+        - list [ref=f51e12]:
+          - listitem [ref=f51e13]:
+            - link "Board" [ref=f51e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f51e15]:
+            - link "Resume" [ref=f51e16] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f51e17]:
+            - link "Contact" [ref=f51e18] [cursor=pointer]:
+              - /url: /apps/mini-tallyiq#contact
+        - generic [ref=f51e19]:
+          - link "GitHub (opens in a new tab)" [ref=f51e20] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f51e25]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f51e26] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f51e31]: (opens in a new tab)
+    - main [ref=f51e67]:
+      - region "Not found" [ref=f51e69]:
+        - heading "Not found" [level=1] [ref=f51e70]:
+          - generic [ref=f51e71]:
+            - generic [ref=f51e72]: Not found
+            - generic [aria-hidden] [ref=f51e73]:
+              - generic [ref=f51e74]:
+                - generic [ref=f51e75]: "N"
+                - generic [ref=f51e76]: O
+                - generic [ref=f51e77]: T
+              - generic [ref=f51e78]:
+                - generic [ref=f51e79]: F
+                - generic [ref=f51e80]: O
+                - generic [ref=f51e81]: U
+                - generic [ref=f51e82]: "N"
+                - generic [ref=f51e83]: D
+        - paragraph [ref=f51e84]: No departures leave from this address. The page may have moved when the site was rebuilt.
+        - link "Back to the board" [ref=f51e85] [cursor=pointer]:
+          - /url: /
+    - contentinfo "Connections" [ref=f51e35]:
+      - heading "Connections" [level=2] [ref=f51e36]
+      - list [ref=f51e37]:
+        - listitem [ref=f51e38]:
+          - generic [ref=f51e39]: Email
+          - link "andyyeung122@gmail.com" [ref=f51e40] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f51e41]:
+          - generic [ref=f51e42]: Phone
+          - link "646-387-0136" [ref=f51e43] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f51e44]:
+          - generic [ref=f51e45]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f51e46] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f51e51]: (opens in a new tab)
+        - listitem [ref=f51e52]:
+          - generic [ref=f51e53]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f51e54] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f51e59]: (opens in a new tab)
+        - listitem [ref=f51e60]:
+          - generic [ref=f51e61]: Resume
+          - link "View or download the PDF" [ref=f51e62] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f51e66]: Andy Yeung · New York, NY

@@ -1,0 +1,162 @@
+- generic [ref=f2e2]:
+  - link "Skip to content" [ref=f2e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f2e4]:
+    - banner [ref=f2e5]:
+      - link "Andy Yeung, home" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f2e7]:
+          - generic [ref=f2e8]: A
+          - generic [ref=f2e9]: "Y"
+        - generic [ref=f2e10]: Andy Yeung
+      - navigation "Primary" [ref=f2e11]:
+        - list [ref=f2e12]:
+          - listitem [ref=f2e13]:
+            - link "Board" [ref=f2e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f2e15]:
+            - link "Resume" [ref=f2e16] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f2e17]:
+            - link "Contact" [ref=f2e18] [cursor=pointer]:
+              - /url: /#contact
+        - generic [ref=f2e19]:
+          - link "GitHub (opens in a new tab)" [ref=f2e20] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f2e25]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f2e26] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f2e31]: (opens in a new tab)
+    - main [ref=f2e33]:
+      - generic [ref=f2e34]:
+        - region "Andy Yeung" [ref=f2e35]:
+          - heading "Andy Yeung" [level=1] [ref=f2e36]:
+            - generic [ref=f2e37]:
+              - generic [ref=f2e38]: Andy Yeung
+              - generic [ref=f2e40]: U
+          - generic [ref=f2e51]:
+            - paragraph [ref=f2e52]: Full Stack Software Engineer
+            - paragraph [ref=f2e53]: New York, NY
+            - paragraph [ref=f2e54]: Open to full-time roles
+          - paragraph [ref=f2e56]: I build enterprise financial-services web applications, from accessible TypeScript front ends to RESTful C#/.NET backends on SQL Server. At SS&C I led our move from server-side rendering to a single-page app and re-architected an Angular design system into a framework-agnostic component library teams across the org adopted.
+        - region "Departures" [ref=f2e58]:
+          - heading "Departures" [level=2] [ref=f2e59]
+          - table [ref=f2e60]:
+            - rowgroup [ref=f2e61]:
+              - row [ref=f2e62]:
+                - columnheader "Destination" [ref=f2e63]
+                - columnheader "Via" [ref=f2e64]
+                - columnheader "Type" [ref=f2e65]
+                - columnheader "Status" [ref=f2e66]
+            - rowgroup [ref=f2e67]:
+              - row [ref=f2e68]:
+                - rowheader "Case studies" [ref=f2e69]
+              - row [ref=f2e70]:
+                - cell [ref=f2e71]:
+                  - link "SSR to SPA migration case study" [ref=f2e74] [cursor=pointer]:
+                    - /url: /work/ssr-to-spa
+                    - generic [ref=f2e75]: SSR to SPA migration
+                - cell "SS&C · 2024–26" [ref=f2e99]
+                - cell "Case study" [ref=f2e100]
+                - cell "Boarding" [ref=f2e101]
+              - row [ref=f2e106]:
+                - cell [ref=f2e107]:
+                  - link "Framework-agnostic component library case study" [ref=f2e110] [cursor=pointer]:
+                    - /url: /work/component-library
+                    - generic [ref=f2e111]: Component library
+                - cell "SS&C · 2022–26" [ref=f2e132]
+                - cell "Case study" [ref=f2e133]
+                - cell "Boarding" [ref=f2e134]
+            - rowgroup [ref=f2e139]:
+              - row [ref=f2e140]:
+                - rowheader "Live apps" [ref=f2e141]
+              - row [ref=f2e142]:
+                - cell [ref=f2e143]:
+                  - link "Spotter, live app (opens in a new tab)" [ref=f2e146] [cursor=pointer]:
+                    - /url: https://spotter-2db82.web.app
+                    - generic [ref=f2e147]: Spotter
+                - cell "Angular · Firebase" [ref=f2e158]
+                - cell "Live app" [ref=f2e159]
+                - cell "On time" [ref=f2e160]
+            - rowgroup [ref=f2e166]:
+              - row [ref=f2e167]:
+                - rowheader "Archive" [ref=f2e168]
+              - row [ref=f2e169]:
+                - cell [ref=f2e170]:
+                  - link "Snikie on GitHub (opens in a new tab)" [ref=f2e173] [cursor=pointer]:
+                    - /url: https://github.com/snikie/Snikie
+                    - generic [ref=f2e174]: Snikie
+                - cell "Angular · Firebase" [ref=f2e184]
+                - cell "Archive" [ref=f2e185]
+                - cell "Departed" [ref=f2e186]
+              - row [ref=f2e192]:
+                - cell [ref=f2e193]:
+                  - link "Fitness Calendar on GitHub (opens in a new tab)" [ref=f2e196] [cursor=pointer]:
+                    - /url: https://github.com/varunchennamadhava/FitnessCalander
+                    - generic [ref=f2e197]: Fitness Calendar
+                - cell "Angular · MySQL" [ref=f2e217]
+                - cell "Archive" [ref=f2e218]
+                - cell "Departed" [ref=f2e219]
+              - row [ref=f2e225]:
+                - cell [ref=f2e226]:
+                  - link "EbayAmazon on GitHub (opens in a new tab)" [ref=f2e229] [cursor=pointer]:
+                    - /url: https://github.com/andyyeung122/EbayAmazon
+                    - generic [ref=f2e230]: EbayAmazon
+                - cell "Java" [ref=f2e244]
+                - cell "Archive" [ref=f2e245]
+                - cell "Departed" [ref=f2e246]
+              - row [ref=f2e252]:
+                - cell [ref=f2e253]:
+                  - link "Mini-Game on GitHub (opens in a new tab)" [ref=f2e256] [cursor=pointer]:
+                    - /url: https://github.com/SheinH/Survival-Game
+                    - generic [ref=f2e257]: Mini-Game
+                - cell "Java" [ref=f2e270]
+                - cell "Archive" [ref=f2e271]
+                - cell "Departed" [ref=f2e272]
+        - region "Profile" [ref=f2e279]:
+          - heading "Profile" [level=2] [ref=f2e280]
+          - generic [ref=f2e281]:
+            - paragraph [ref=f2e282]: I use Claude Code daily to move faster, and I review everything it writes before it ships.
+            - generic [ref=f2e283]:
+              - generic [ref=f2e284]:
+                - term [ref=f2e285]: Languages
+                - definition [ref=f2e286]: TypeScript, JavaScript, C#, Python, SQL (MySQL, T-SQL), HTML, CSS/SCSS
+              - generic [ref=f2e287]:
+                - term [ref=f2e288]: Frameworks & tools
+                - definition [ref=f2e289]: Angular, Vue, React, RxJS, .NET, Postman, Git, Jira, Swagger, Storybook, AG Grid
+              - generic [ref=f2e290]:
+                - term [ref=f2e291]: AI & agentic tools
+                - definition [ref=f2e292]: Claude Code
+              - generic [ref=f2e293]:
+                - term [ref=f2e294]: Education
+                - definition [ref=f2e295]: B.S. Computer Science, The City College of New York, December 2020
+    - contentinfo "Connections" [ref=f2e298]:
+      - heading "Connections" [level=2] [ref=f2e299]
+      - list [ref=f2e300]:
+        - listitem [ref=f2e301]:
+          - generic [ref=f2e302]: Email
+          - link "andyyeung122@gmail.com" [ref=f2e303] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f2e304]:
+          - generic [ref=f2e305]: Phone
+          - link "646-387-0136" [ref=f2e306] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f2e307]:
+          - generic [ref=f2e308]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f2e309] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f2e314]: (opens in a new tab)
+        - listitem [ref=f2e315]:
+          - generic [ref=f2e316]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f2e317] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f2e322]: (opens in a new tab)
+        - listitem [ref=f2e323]:
+          - generic [ref=f2e324]: Resume
+          - link "View or download the PDF" [ref=f2e325] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f2e329]: Andy Yeung · New York, NY

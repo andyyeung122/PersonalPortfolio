@@ -1,0 +1,12 @@
+[      56ms] [LOG] Angular is running in development mode. @ http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:9389
+[      90ms] [ERROR] ERROR RuntimeError: NG0904: unsafe value used in a resource URL context (see https://angular.dev/best-practices/security#preventing-cross-site-scripting-xss). Find more at https://v22.angular.dev/errors/NG0904
+    at ɵɵsanitizeResourceUrl (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:2759:8)
+    at setElementAttribute (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:2701:65)
+    at elementAttributeInternal (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:4561:2)
+    at Module.ɵɵattribute (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:11471:3)
+    at ResumePage_Template (http://localhost:4300/chunk-VOFEZSSB.js:45:10)
+    at executeTemplate (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:4380:3)
+    at refreshView (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:4928:28)
+    at detectChangesInView (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:5071:25)
+    at detectChangesInViewIfAttached (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:5057:2)
+    at detectChangesInComponent (http://localhost:4300/@fs/C:/Users/hqcql/Documents/GitHub/PersonalPortfolio/.angular/cache/22.2.6/personal-portfolio/vite/deps/core-CrVEmfUQ.js?v=34c9b504:5050:3) @ http://localhost:4300/@vite/client:368

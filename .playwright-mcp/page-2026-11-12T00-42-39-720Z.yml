@@ -1,0 +1,128 @@
+- generic [ref=f6e2]:
+  - link "Skip to content" [ref=f6e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f6e4]:
+    - banner [ref=f6e5]:
+      - link "Andy Yeung, home" [ref=f6e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f6e7]:
+          - generic [ref=f6e8]: A
+          - generic [ref=f6e9]: "Y"
+        - generic [ref=f6e10]: Andy Yeung
+      - navigation "Primary" [ref=f6e11]:
+        - list [ref=f6e12]:
+          - listitem [ref=f6e13]:
+            - link "Board" [ref=f6e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f6e15]:
+            - link "Resume" [ref=f6e16] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f6e17]:
+            - link "Contact" [ref=f6e18] [cursor=pointer]:
+              - /url: /work/ssr-to-spa#contact
+        - generic [ref=f6e19]:
+          - link "GitHub (opens in a new tab)" [ref=f6e20] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f6e25]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f6e26] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f6e31]: (opens in a new tab)
+    - main [ref=f6e67]:
+      - article [ref=f6e69]:
+        - generic [ref=f6e70]:
+          - link "Departures" [ref=f6e71] [cursor=pointer]:
+            - /url: /
+          - heading "SSR to SPA migration" [level=1] [ref=f6e75]:
+            - generic [aria-hidden] [ref=f6e77]:
+              - generic [ref=f6e78]: SSR to SPA
+              - generic [aria-hidden] [ref=f6e79]:
+                - generic [ref=f6e80]:
+                  - generic [ref=f6e81]: S
+                  - generic [ref=f6e82]: S
+                  - generic [ref=f6e83]: R
+                - generic [ref=f6e84]:
+                  - generic [ref=f6e85]: T
+                  - generic [ref=f6e86]: O
+                - generic [ref=f6e87]:
+                  - generic [ref=f6e88]: S
+                  - generic [ref=f6e89]: P
+                  - generic [ref=f6e90]: A
+          - paragraph [ref=f6e91]: I led my team’s migration from server-side rendering to a single-page application on SS&C’s client-facing fund administration portal.
+          - generic [ref=f6e92]:
+            - generic [ref=f6e93]:
+              - term [ref=f6e94]: Organization
+              - definition [ref=f6e95]: SS&C Technologies
+            - generic [ref=f6e96]:
+              - term [ref=f6e97]: Role
+              - definition [ref=f6e98]: Full-Stack Software Engineer
+            - generic [ref=f6e99]:
+              - term [ref=f6e100]: Years
+              - definition [ref=f6e101]: 2024–2026
+            - generic [ref=f6e102]:
+              - term [ref=f6e103]: Stack
+              - definition [ref=f6e104]: TypeScript · C#/.NET · SQL Server
+            - generic [ref=f6e105]:
+              - term [ref=f6e106]: Status
+              - definition [ref=f6e107]: Boarding
+        - generic [ref=f6e110]:
+          - figure "How a page view works, before and after the migration." [ref=f6e111]:
+            - generic [ref=f6e113]:
+              - paragraph [ref=f6e114]: "Before: server-side rendering"
+              - list [ref=f6e115]:
+                - listitem [ref=f6e116]: Click a link
+                - listitem [ref=f6e117]: Server builds the whole page
+                - listitem [ref=f6e118]: Browser reloads everything
+            - generic [ref=f6e119]:
+              - paragraph [ref=f6e120]: "After: single-page app"
+              - list [ref=f6e121]:
+                - listitem [ref=f6e122]: App shell loads once
+                - listitem [ref=f6e123]: Router swaps the view in the browser
+                - listitem [ref=f6e124]: REST API returns just the data
+          - generic [ref=f6e125]:
+            - generic [ref=f6e126]:
+              - heading "The platform" [level=2] [ref=f6e127]
+              - paragraph [ref=f6e128]: The portal is SS&C’s client-facing fund administration platform. It unifies more than 150 fund applications through Application Request Routing (ARR) and carries fund management workflows, secure document upload and management, and data-driven analytics reporting.
+            - generic [ref=f6e129]:
+              - heading "The migration" [level=2] [ref=f6e130]
+              - paragraph [ref=f6e131]: I led the team’s move from server-side rendering, where the server builds every page, to a single-page application that loads once and talks to RESTful APIs as people move through it. Alongside the migration, I led delivery of new user-facing features.
+            - generic [ref=f6e132]:
+              - heading "The backend underneath" [level=2] [ref=f6e133]
+              - paragraph [ref=f6e134]: On the API side I refactored legacy code and RESTful endpoints to meet client requirements, writing MSTest unit tests, implementing JWT-based authentication with role-based access control, and applying secure coding practices. I also designed relational schemas in SQL Server that streamlined the client onboarding workflow.
+            - generic [ref=f6e135]:
+              - heading "How I work" [level=2] [ref=f6e136]
+              - paragraph [ref=f6e137]: I use Claude Code daily for feature work, refactoring, debugging and documentation. It cut the time I spend writing code and unit tests by roughly 60%, and every line it writes goes through code review before it ships.
+        - navigation "Next case study" [ref=f6e139]:
+          - link "Next departure Framework-agnostic component library" [ref=f6e140] [cursor=pointer]:
+            - /url: /work/component-library
+            - generic [ref=f6e141]: Next departure
+            - generic [ref=f6e142]: Framework-agnostic component library
+    - contentinfo "Connections" [ref=f6e35]:
+      - heading "Connections" [level=2] [ref=f6e36]
+      - list [ref=f6e37]:
+        - listitem [ref=f6e38]:
+          - generic [ref=f6e39]: Email
+          - link "andyyeung122@gmail.com" [ref=f6e40] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f6e41]:
+          - generic [ref=f6e42]: Phone
+          - link "646-387-0136" [ref=f6e43] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f6e44]:
+          - generic [ref=f6e45]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f6e46] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f6e51]: (opens in a new tab)
+        - listitem [ref=f6e52]:
+          - generic [ref=f6e53]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f6e54] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f6e59]: (opens in a new tab)
+        - listitem [ref=f6e60]:
+          - generic [ref=f6e61]: Resume
+          - link "View or download the PDF" [ref=f6e62] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f6e66]: Andy Yeung · New York, NY

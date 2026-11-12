@@ -1,0 +1,132 @@
+- generic [ref=f30e2]:
+  - link "Skip to content" [ref=f30e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f30e4]:
+    - banner [ref=f30e5]:
+      - link "Andy Yeung, home" [ref=f30e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f30e7]:
+          - generic [ref=f30e8]: A
+          - generic [ref=f30e9]: "Y"
+        - generic [ref=f30e10]: Andy Yeung
+      - navigation "Primary" [ref=f30e11]:
+        - list [ref=f30e12]:
+          - listitem [ref=f30e13]:
+            - link "Board" [ref=f30e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f30e15]:
+            - link "Resume" [ref=f30e16] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f30e17]:
+            - link "Contact" [ref=f30e18] [cursor=pointer]:
+              - /url: /work/component-library#contact
+        - generic [ref=f30e19]:
+          - link "GitHub (opens in a new tab)" [ref=f30e20] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f30e25]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f30e26] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f30e31]: (opens in a new tab)
+    - main [ref=f30e33]:
+      - article [ref=f30e35]:
+        - generic [ref=f30e36]:
+          - link "Departures" [ref=f30e37] [cursor=pointer]:
+            - /url: /
+          - heading "Framework-agnostic component library" [level=1] [ref=f30e41]:
+            - generic [aria-hidden] [ref=f30e43]:
+              - generic [ref=f30e44]: Component library
+              - generic [aria-hidden] [ref=f30e45]:
+                - generic [ref=f30e46]:
+                  - generic [ref=f30e47]: C
+                  - generic [ref=f30e48]: O
+                  - generic [ref=f30e49]: M
+                  - generic [ref=f30e50]: P
+                  - generic [ref=f30e51]: O
+                  - generic [ref=f30e52]: "N"
+                  - generic [ref=f30e53]: E
+                  - generic [ref=f30e54]: "N"
+                  - generic [ref=f30e55]: T
+                - generic [ref=f30e56]:
+                  - generic [ref=f30e57]: L
+                  - generic [ref=f30e58]: I
+                  - generic [ref=f30e59]: B
+                  - generic [ref=f30e60]: R
+                  - generic [ref=f30e61]: A
+                  - generic [ref=f30e62]: R
+                  - generic [ref=f30e63]: "Y"
+          - paragraph [ref=f30e64]: I built an Angular design system for SS&C’s Fund Services application suite, then re-architected it into a framework-agnostic component library so any team could adopt it, whatever their stack.
+          - generic [ref=f30e65]:
+            - generic [ref=f30e66]:
+              - term [ref=f30e67]: Organization
+              - definition [ref=f30e68]: SS&C Technologies
+            - generic [ref=f30e69]:
+              - term [ref=f30e70]: Roles
+              - definition [ref=f30e71]: Assistant Manager, Software Engineering, then Full-Stack Software Engineer
+            - generic [ref=f30e72]:
+              - term [ref=f30e73]: Years
+              - definition [ref=f30e74]: 2022–2026
+            - generic [ref=f30e75]:
+              - term [ref=f30e76]: Stack
+              - definition [ref=f30e77]: Angular · TypeScript · CSS/SCSS
+            - generic [ref=f30e78]:
+              - term [ref=f30e79]: Status
+              - definition [ref=f30e80]: Boarding
+        - generic [ref=f30e83]:
+          - figure "From one framework’s design system to components any stack can use." [ref=f30e84]:
+            - generic [ref=f30e86]:
+              - paragraph [ref=f30e87]: "2022–24: Angular design system"
+              - list [ref=f30e88]:
+                - listitem [ref=f30e89]: Reusable Angular components
+                - listitem [ref=f30e90]: One UI across Fund Services
+                - listitem [ref=f30e91]: Angular teams only
+            - generic [ref=f30e92]:
+              - paragraph [ref=f30e93]: "2024–26: framework-agnostic library"
+              - list [ref=f30e94]:
+                - listitem [ref=f30e95]: Same components, no framework lock-in
+                - listitem [ref=f30e96]: Reusable across tech stacks
+                - listitem [ref=f30e97]: Cross-team adoption
+          - generic [ref=f30e98]:
+            - generic [ref=f30e99]:
+              - heading "One look across the suite" [level=2] [ref=f30e100]
+              - paragraph [ref=f30e101]: As Assistant Manager, Software Engineering, I spearheaded the design and development of an Angular-based design system and reusable component library. It established a consistent UI and UX across the Fund Services application suite.
+            - generic [ref=f30e102]:
+              - heading "Getting teams to adopt it" [level=2] [ref=f30e103]
+              - paragraph [ref=f30e104]: Adoption was as much the job as the code. I worked with multiple engineering teams to integrate the design system, gave technical guidance, and embedded as a loaned developer on partner teams to deliver features and unblock critical deadlines.
+            - generic [ref=f30e105]:
+              - heading "Making it framework-agnostic" [level=2] [ref=f30e106]
+              - paragraph [ref=f30e107]: An Angular-only library stops at Angular teams. I re-architected the design system into a framework-agnostic component library, so the same reusable components work for any team regardless of tech stack.
+        - navigation "Next case study" [ref=f30e109]:
+          - link "Next departure SSR to SPA migration" [ref=f30e110] [cursor=pointer]:
+            - /url: /work/ssr-to-spa
+            - generic [ref=f30e111]: Next departure
+            - generic [ref=f30e112]: SSR to SPA migration
+    - contentinfo "Connections" [ref=f30e118]:
+      - heading "Connections" [level=2] [ref=f30e119]
+      - list [ref=f30e120]:
+        - listitem [ref=f30e121]:
+          - generic [ref=f30e122]: Email
+          - link "andyyeung122@gmail.com" [ref=f30e123] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f30e124]:
+          - generic [ref=f30e125]: Phone
+          - link "646-387-0136" [ref=f30e126] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f30e127]:
+          - generic [ref=f30e128]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f30e129] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f30e134]: (opens in a new tab)
+        - listitem [ref=f30e135]:
+          - generic [ref=f30e136]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f30e137] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f30e142]: (opens in a new tab)
+        - listitem [ref=f30e143]:
+          - generic [ref=f30e144]: Resume
+          - link "View or download the PDF" [ref=f30e145] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f30e149]: Andy Yeung · New York, NY

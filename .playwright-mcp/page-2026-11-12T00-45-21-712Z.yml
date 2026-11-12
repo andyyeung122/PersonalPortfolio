@@ -1,0 +1,78 @@
+- generic [ref=f23e2]:
+  - link "Skip to content" [ref=f23e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f23e4]:
+    - banner [ref=f23e5]:
+      - link "Andy Yeung, home" [ref=f23e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f23e7]:
+          - generic [ref=f23e8]: A
+          - generic [ref=f23e9]: "Y"
+        - generic [ref=f23e10]: Andy Yeung
+      - navigation "Primary" [ref=f23e11]:
+        - list [ref=f23e12]:
+          - listitem [ref=f23e13]:
+            - link "Board" [ref=f23e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f23e15]:
+            - link "Resume" [ref=f23e16] [cursor=pointer]:
+              - /url: /resume
+          - listitem [ref=f23e17]:
+            - link "Contact" [ref=f23e18] [cursor=pointer]:
+              - /url: /resume#contact
+        - generic [ref=f23e19]:
+          - link "GitHub (opens in a new tab)" [ref=f23e20] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: GitHub
+            - generic [ref=f23e25]: (opens in a new tab)
+          - link "LinkedIn (opens in a new tab)" [ref=f23e26] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: LinkedIn
+            - generic [ref=f23e31]: (opens in a new tab)
+    - main [ref=f23e33]:
+      - region "Resume" [ref=f23e35]:
+        - generic [ref=f23e36]:
+          - heading "Resume" [level=1] [ref=f23e37]:
+            - generic [ref=f23e38]:
+              - generic [ref=f23e39]: Resume
+              - generic [ref=f23e41]:
+                - generic [ref=f23e42]: R
+                - generic [ref=f23e43]: E
+                - generic [ref=f23e44]: S
+                - generic [ref=f23e45]: U
+                - generic [ref=f23e46]: M
+                - generic [ref=f23e47]: E
+          - generic [ref=f23e48]:
+            - link "Download PDF" [ref=f23e49] [cursor=pointer]:
+              - /url: assets/pdf/Andy_Yeung_Resume.pdf
+            - link "Open in a new tab" [ref=f23e53] [cursor=pointer]:
+              - /url: assets/pdf/Andy_Yeung_Resume.pdf
+        - generic "Andy Yeung's resume (PDF)" [ref=f23e58]
+    - contentinfo "Connections" [ref=f23e61]:
+      - heading "Connections" [level=2] [ref=f23e62]
+      - list [ref=f23e63]:
+        - listitem [ref=f23e64]:
+          - generic [ref=f23e65]: Email
+          - link "andyyeung122@gmail.com" [ref=f23e66] [cursor=pointer]:
+            - /url: mailto:andyyeung122@gmail.com
+        - listitem [ref=f23e67]:
+          - generic [ref=f23e68]: Phone
+          - link "646-387-0136" [ref=f23e69] [cursor=pointer]:
+            - /url: tel:+16463870136
+        - listitem [ref=f23e70]:
+          - generic [ref=f23e71]: GitHub
+          - link "github.com/andyyeung122 (opens in a new tab)" [ref=f23e72] [cursor=pointer]:
+            - /url: https://github.com/andyyeung122
+            - text: github.com/andyyeung122
+            - generic [ref=f23e77]: (opens in a new tab)
+        - listitem [ref=f23e78]:
+          - generic [ref=f23e79]: LinkedIn
+          - link "linkedin.com/in/andy-yeung (opens in a new tab)" [ref=f23e80] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/andy-yeung-389440162/
+            - text: linkedin.com/in/andy-yeung
+            - generic [ref=f23e85]: (opens in a new tab)
+        - listitem [ref=f23e86]:
+          - generic [ref=f23e87]: Resume
+          - link "View or download the PDF" [ref=f23e88] [cursor=pointer]:
+            - /url: /resume
+      - paragraph [ref=f23e92]: Andy Yeung · New York, NY
