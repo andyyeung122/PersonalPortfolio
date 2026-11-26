@@ -6,12 +6,13 @@ export interface LiveApp {
   /** Flap boards carry no arrows, so use words. */
   flapTitle: string;
   summary: string;
-  liveUrl: string;
+  /** Omit for projects that only run locally. */
+  liveUrl?: string;
   repoUrl: string;
   /** Shown before visitors open the live app (cold starts, demo data). */
   notice?: string;
   meta: { label: string; value: string }[];
-  screenshot: { src: string; width: number; height: number; alt: string; caption: string };
+  screenshot?: { src: string; width: number; height: number; alt: string; caption: string };
   highlights: { heading: string; points: string[] }[];
 }
 
@@ -71,6 +72,57 @@ export const LIVE_APPS: LiveApp[] = [
           'Point-in-time AR aging and DSO: move the as-of date and everything recomputes as it stood that day.',
           'Anomaly flags use a median-based modified z-score so one huge past invoice can’t skew them. Approving a flagged invoice requires a note.',
           'Invoice PDFs render on the server, with a DRAFT watermark on anything not posted. Charts use a color-blind-checked palette and offer table views.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'poe-advisor',
+    name: 'PoE Advisor',
+    flapTitle: 'PoE Advisor',
+    summary:
+      'A chat agent for Path of Exile 1. Point it at your character and ask for your next cost-effective upgrade for survivability and damage, or for the money-making strategies that pay right now. It answers from live price, trade and character data.',
+    repoUrl: 'https://github.com/andyyeung122/poe-advisor',
+    notice:
+      'Not hosted: it runs on your own machine, as a terminal chat on the Anthropic API or as an MCP server inside Claude Code. Setup steps are in the README.',
+    meta: [
+      { label: 'Language', value: 'Python' },
+      { label: 'Model', value: 'Claude · tool use' },
+      { label: 'Interfaces', value: 'CLI chat · MCP server' },
+      { label: 'Retrieval', value: 'BM25 over Reddit' },
+      { label: 'Tests', value: 'pytest, offline' },
+    ],
+    highlights: [
+      {
+        heading: 'Live data, one build shape',
+        points: [
+          'Prices come from poe.ninja and rare-item searches from the official trade API. Builds load from poe.ninja, the pathofexile.com character API or a Path of Building code, normalized into one snapshot.',
+          'The trade client tracks the X-Rate-Limit headers the site sends, so it stays inside its limits.',
+        ],
+      },
+      {
+        heading: 'Gaps first, then purchases',
+        points: [
+          'A deterministic pass flags objective weaknesses: uncapped resistances, a low life pool or max hit for the level, missing flask immunities, under-levelled gems, small links, a missing anoint.',
+          'Claude turns each gap into a priced purchase, keeping the current item’s life and resistances as minimums so a swap doesn’t open a new hole.',
+          'Options are ranked by improvement per divine, with a top 3 for survivability and for damage, each with a trade link or craft steps.',
+          'DPS-gain figures are estimates. Only Path of Building computes exact before and after numbers, so a candidate goes there before a big purchase.',
+        ],
+      },
+      {
+        heading: 'Retrieval that ages out',
+        points: [
+          'Reddit strategy posts and top comments go into a local BM25 index, which suits queries that hinge on exact jargon like “T17” or “Mageblood”.',
+          'Scores blend with a 90-day half-life on post age, since a farming strategy from three leagues ago can be wrong now.',
+          'Claude’s web search fills in fresh guides and patch notes when the index is thin, and can be turned off.',
+        ],
+      },
+      {
+        heading: 'Two ways in, one set of rules',
+        points: [
+          'The same tools run as a terminal chat on the Anthropic API or through an MCP server in Claude Code, both following one advisor prompt.',
+          'Prompt caching keeps the API chat cheap: an upgrade question that loads a build and runs a few lookups usually costs a few cents to a few tens of cents.',
+          'Tests run offline: PoB parsing, the gap rules, rate-limit math, retrieval ranking, the trade query shape, the agent’s tool loop with a fake Claude client, and the MCP server protocol.',
         ],
       },
     ],

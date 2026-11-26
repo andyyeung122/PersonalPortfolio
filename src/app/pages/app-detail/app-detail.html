@@ -11,10 +11,12 @@
       <p class="head__summary">{{ a.summary }}</p>
 
       <div class="actions">
-        <a class="btn btn--solid" [href]="a.liveUrl" target="_blank" rel="noopener">
-          Open the app <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
-        </a>
-        <a class="btn" [href]="a.repoUrl" target="_blank" rel="noopener">
+        @if (a.liveUrl) {
+          <a class="btn btn--solid" [href]="a.liveUrl" target="_blank" rel="noopener">
+            Open the app <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
+          </a>
+        }
+        <a class="btn" [class.btn--solid]="!a.liveUrl" [href]="a.repoUrl" target="_blank" rel="noopener">
           View the code <app-icon name="external" /><span class="sr-only">(opens in a new tab)</span>
         </a>
       </div>
@@ -40,17 +42,14 @@
     <div class="rail"></div>
 
     <div class="body panel">
-      <figure class="display">
-        <div class="display__screen">
-          <img
-            [src]="a.screenshot.src"
-            [width]="a.screenshot.width"
-            [height]="a.screenshot.height"
-            [alt]="a.screenshot.alt"
-          />
-        </div>
-        <figcaption>{{ a.screenshot.caption }}</figcaption>
-      </figure>
+      @if (a.screenshot; as shot) {
+        <figure class="display">
+          <div class="display__screen">
+            <img [src]="shot.src" [width]="shot.width" [height]="shot.height" [alt]="shot.alt" />
+          </div>
+          <figcaption>{{ shot.caption }}</figcaption>
+        </figure>
+      }
 
       <div class="highlights">
         @for (h of a.highlights; track h.heading) {

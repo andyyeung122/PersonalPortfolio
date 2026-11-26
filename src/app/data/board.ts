@@ -6,7 +6,7 @@ export interface BoardRow {
   /** Full name for screen readers and link text. */
   name: string;
   via: string;
-  type: 'Case study' | 'Live app' | 'Archive';
+  type: 'Case study' | 'Live app' | 'Project' | 'Archive';
   status: RowStatus;
   /** Internal route (case studies) or external URL. */
   href: string;
@@ -24,7 +24,7 @@ export const STATUS_LABEL: Record<RowStatus, string> = {
   departed: 'Departed',
 };
 
-// To add a deployed app, add a row to "Live apps". The board grows on its own.
+// To add a deployed app, add a row to "Live apps"; a local-only one goes under "Projects". The board grows on its own.
 export const BOARD: BoardGroup[] = [
   {
     label: 'Case studies',
@@ -69,6 +69,20 @@ export const BOARD: BoardGroup[] = [
         status: 'on-time',
         href: 'https://spotter-2db82.web.app',
         external: true,
+      },
+    ],
+  },
+  {
+    label: 'Projects',
+    rows: [
+      {
+        destination: 'PoE Advisor',
+        name: 'PoE Advisor, AI chat agent',
+        via: 'Python · Claude',
+        type: 'Project',
+        status: 'on-time',
+        href: '/apps/poe-advisor',
+        external: false,
       },
     ],
   },

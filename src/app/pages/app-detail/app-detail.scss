@@ -129,12 +129,16 @@ figcaption {
   color: var(--dim);
 }
 
+// The divider only separates highlights from a screenshot above them.
+.display + .highlights {
+  border-top: 2px solid var(--steel-700);
+  padding-top: clamp(28px, 4vw, 48px);
+}
+
 .highlights {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
   gap: clamp(32px, 4vw, 48px) clamp(32px, 4vw, 64px);
-  border-top: 2px solid var(--steel-700);
-  padding-top: clamp(28px, 4vw, 48px);
 
   h2 {
     font-family: var(--font-board);
